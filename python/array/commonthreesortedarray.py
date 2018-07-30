@@ -1,5 +1,6 @@
 # http://www.geeksforgeeks.org/find-common-elements-three-sorted-arrays/
 
+import utils.session
 def common_elements(input1, input2, input3):
     result = []
     i = 0

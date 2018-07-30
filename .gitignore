@@ -12,3 +12,5 @@ build/
 python/graph/__pycache__/
 python/.idea
 target/
+config.bat
+node_modules
